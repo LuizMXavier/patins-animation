@@ -1,0 +1,5 @@
+section.hero {
+    max-width: 80rem;
+    padding: 2.5rem 2rem;
+    margin-inline: auto;
+}
