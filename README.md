@@ -31,11 +31,11 @@ Uma landing page moderna e interativa para a marca fictícia **Snitap**, que dem
 
 ## 🖼️ Preview
 
-![Prévia do Projeto](./assets/preview.png)
+![Prévia do Projeto](./assets/tela.png)
 
 ---
 
 ## 🔗 Acesse o Projeto
 
-- **GitHub Pages:** [Clique aqui para visualizar](https://seu-usuario.github.io/seu-repositorio)  
-- **Repositório:** [GitHub - Snitap](https://github.com/seu-usuario/seu-repositorio)
+- **GitHub Pages:** [Clique aqui para visualizar](https://luizmxavier.github.io/patins-animation/)  
+- **Repositório:** [GitHub - Snitap](https://github.com/LuizMXavier/patins-animation/tree/main)
