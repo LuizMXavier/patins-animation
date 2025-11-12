@@ -1,7 +1,7 @@
 section.gallery {
   width: 100%;
-  padding: 2.5rem 2rem;
   max-width: 80rem;
+  padding: 2.5rem 2rem;
   margin-inline: auto;
 
   & header {
@@ -21,8 +21,8 @@ section.gallery {
     margin-top: 2rem;
     display: grid;
     grid-template-areas:
-      "A B B"
-      "C C D";
+      'A B B'
+      'C C D';
 
     gap: 2.5rem;
   }
@@ -37,8 +37,8 @@ section.gallery {
     animation-timeline: view();
     animation-range: 100px 300px;
 
-    &[data-delay]{
-        animation-range: 150px 350px;
+    &[data-delay] {
+      animation-range: 150px 350px;
     }
 
     & > img {
@@ -51,6 +51,7 @@ section.gallery {
       & > img {
         scale: 1.1;
       }
+
       figcaption {
         transform: translateY(0);
       }
@@ -59,12 +60,15 @@ section.gallery {
     &:nth-child(1) {
       grid-area: A;
     }
+
     &:nth-child(2) {
       grid-area: B;
     }
+
     &:nth-child(3) {
       grid-area: C;
     }
+
     &:nth-child(4) {
       grid-area: D;
     }
@@ -100,8 +104,8 @@ section.gallery {
 }
 
 @keyframes image-appear {
-    from {
-        opacity: 0;
-        transform: translateY(100%);
-    }
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
 }
