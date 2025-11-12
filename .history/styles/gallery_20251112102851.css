@@ -1,0 +1,14 @@
+section.gallery {
+    width: 100%;
+    padding: 2.5rem 2rem;
+    max-width: 80rem;
+    margin-inline: auto;
+
+    & header {
+        text-align: center;
+    }
+
+    & header span {
+        font: 500 var(--text-sm);
+    }
+}
